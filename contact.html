@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact – Eclipce 2026</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<main class="contact-container">
+
+    <h1 class="page-title">Contact</h1>
+    <nav class="navbar">
+    <ul class="nav-list">
+        <li><a href="index.html">Accueil</a></li>
+        <li><a href="apropos.html">À propos</a></li>
+        <li><a href="contact.html">Contact</a></li>
+    </ul>
+</nav>
+
+    <p class="intro-text">
+        Une question, une remarque ou besoin d’informations supplémentaires sur l’Eclipce ?
+        Remplis ce formulaire et nous te répondrons rapidement.
+    </p>
+
+    <form class="contact-form">
+
+        <fieldset class="form-block">
+            <legend>Informations personnelles</legend>
+
+            <label for="name">Nom complet :</label>
+            <input type="text" id="name" name="name" required placeholder="Votre nom">
+
+            <label for="email">Adresse email :</label>
+            <input type="email" id="email" name="email" required placeholder="exemple@mail.com">
+
+            <label for="phone">Téléphone (optionnel) :</label>
+            <input type="tel" id="phone" name="phone" placeholder="05 2548 4549 ">
+        </fieldset>
+
+        <fieldset class="form-block">
+            <legend>Votre demande</legend>
+
+            <label for="subject">Sujet :</label>
+            <select id="subject" name="subject" required>
+                <option value="">-- Choisissez un sujet --</option>
+                <option value="infos">Demande d’informations</option>
+                <option value="securite">Questions sur la sécurité</option>
+                <option value="evenement">Organisation de l’événement</option>
+                <option value="autre">Autre</option>
+            </select>
+
+            <label for="message">Message :</label>
+            <textarea id="message" name="message" required placeholder="Votre message ici...">
